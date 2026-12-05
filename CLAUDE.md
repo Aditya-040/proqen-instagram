@@ -50,7 +50,7 @@ which starts the workflow. GitHub cron runs are only a late backup. Posting day 
 
 - `cover` {kicker, title, sub, theme?} · `point` {num, title, body, tip?, tip_label?} · `steps` {kicker, title, items:[[t,d]]}
 - `cta` {title, sub, kicker?} (use as last carousel slide) · `sheet_vs` {kicker, title}
-- `pos` {kicker, title, sub, tags, lines:[[item,amt]], total} · `chat` {kicker, title, chat:[[me|them,text] | ["buttons",[..]]], sub}
+- `pos` {kicker, title, sub, tags, lines:[[item,amt]], total, pos_head?, pos_meta?} (receipt header; default "TABLE 7" / "KOT #0482 · 8:42 PM") · `chat` {kicker, title, chat:[[me|them,text] | ["buttons",[..]]], sub}
 - `grid` {kicker, title, items:[[emoji,title,desc]] (4–8), sub?, theme?} · `flow` {kicker, title, flow:[[emoji,title,desc]] (≤5), sub}
 - `site` {kicker, title, domain, site_kicker, site_title, site_items:[3], tags, site_cta?} (website mockup; site_cta = button text, default "Order now")
 - `app` {kicker, title, sub, tags, app_hello, app_title, app_card_label, app_card_value, app_rows:[[a,b]] (4), app_nav?:[4]} (phone mockup; app_nav default Home/Orders/Offers/Profile)

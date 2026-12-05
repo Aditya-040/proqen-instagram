@@ -2693,5 +2693,102 @@
       }
     ],
     "caption": "December means more customers, more staff and more things slipping through the cracks. Is your team still running on registers and phone calls? 📱\n\n5 jobs a simple staff app can take over:\n1️⃣ Attendance, shifts and overtime, ready for salary day\n2️⃣ Table orders sent to the kitchen as a KOT instantly\n3️⃣ Deliveries tracked live, with UPI collected on the spot\n4️⃣ Opening and closing checklists, with photo proof\n5️⃣ Stock requests approved and recorded in one place\n\nProQen builds web and mobile apps for restaurants, cafés, grocery stores, hotels, clinics and growing businesses across India. We start by learning how your team works, then build only what you need, with a demo every week. Apps take 6–12 weeks.\n\nFixed quote before we start, and you own the source code.\n\n💬 Comment \"TEAM\" or WhatsApp +91 94531 26836\n🌐 proqen.com\n\n#mobileapp #webapp #appdevelopment #staffmanagement #restaurantbusiness #smallbusinessindia #businessowners #customsoftware #noida #proqen"
+  },
+  {
+    "id": "p057",
+    "slides": [
+      {
+        "layout": "pos",
+        "kicker": "POS & billing for clothing & gift stores",
+        "title": "Gift season rush? *Bill in seconds.*",
+        "sub": "Barcode billing by size and colour, quick exchanges and stock that updates itself.",
+        "tags": [
+          "Barcode billing",
+          "Size & colour",
+          "Easy exchanges",
+          "UPI"
+        ],
+        "lines": [
+          [
+            "Cotton Shirt (M)",
+            "899"
+          ],
+          [
+            "Kids' Sweater",
+            "749"
+          ],
+          [
+            "Woollen Scarf ×2",
+            "798"
+          ],
+          [
+            "GST 5%",
+            "122"
+          ]
+        ],
+        "total": "₹2,568",
+        "pos_head": "COUNTER 2",
+        "pos_meta": "BILL #0482 · 6:15 PM"
+      }
+    ],
+    "caption": "Christmas and New Year gifting means a full store, a long queue and a pile of exchanges in January. Is your billing counter ready? 🎁\n\nA POS built by ProQen for clothing and gift stores can:\n📷 Bill by barcode scan, with size and colour on every item\n🔁 Handle exchanges in one scan, with stock updated automatically\n📦 Show which sizes are running low before the weekend\n🧾 Print GST invoices and take UPI, card or cash\n📶 Keep billing even when the internet drops\n📊 Show the day's best sellers at closing time\n\nThe bill shown is a sample, not a real customer's order.\n\nFixed quote before we start, and you own the source code.\n\n💬 Comment \"POS\" or WhatsApp +91 94531 26836\n🌐 proqen.com\n\n#retailpos #clothingstore #giftshop #billingsoftware #gstbilling #barcodebilling #inventorymanagement #upi #smallbusinessindia #proqen"
+  },
+  {
+    "id": "p058",
+    "slides": [
+      {
+        "layout": "cover",
+        "kicker": "AI & WhatsApp automation",
+        "title": "Same questions all day? *Let WhatsApp answer.*",
+        "sub": "5 jobs an AI assistant on WhatsApp can take off your team this holiday season. Swipe."
+      },
+      {
+        "layout": "point",
+        "num": "01",
+        "title": "Prices, hours and location",
+        "body": "\"Are you open today?\" \"What's the price?\" Instant, correct answers from your own menu, price list and timings.",
+        "tip_label": "Result →",
+        "tip": "No customer waits for a reply."
+      },
+      {
+        "layout": "point",
+        "num": "02",
+        "title": "Bookings and appointments",
+        "body": "Customers pick a slot or table in the chat. It's saved to your calendar, with a reminder sent the day before.",
+        "tip_label": "Best for →",
+        "tip": "Clinics, salons, restaurants, homestays."
+      },
+      {
+        "layout": "point",
+        "num": "03",
+        "title": "Order status updates",
+        "body": "Order received, being packed, out for delivery. Each update goes out on its own, so nobody has to call you.",
+        "tip_label": "Replaces →",
+        "tip": "\"Where is my order?\" calls."
+      },
+      {
+        "layout": "point",
+        "num": "04",
+        "title": "Payment reminders",
+        "body": "Polite reminders with a UPI link for pending bills, fees or customer credit, sent on the right day.",
+        "tip_label": "Tip →",
+        "tip": "Keep the tone friendly, not pushy."
+      },
+      {
+        "layout": "point",
+        "num": "05",
+        "title": "Hand off to a human",
+        "body": "When a question needs a person, the chat goes to your team with the full history, so nobody asks twice.",
+        "tip_label": "Rule →",
+        "tip": "Automate the routine, not the relationship."
+      },
+      {
+        "layout": "cta",
+        "kicker": "ProQen AI & WhatsApp automation",
+        "title": "Every customer answered, *even at midnight.*",
+        "sub": "WhatsApp assistants built on your menu, prices and rules. Fixed quote, and you own the source code."
+      }
+    ],
+    "caption": "How many times a day does your team answer \"Are you open?\" or \"What's the price?\" on WhatsApp? 💬\n\nDuring the holiday rush, those messages pile up and real customers wait. 5 jobs an AI assistant on WhatsApp can handle for you:\n1️⃣ Answer questions on prices, hours and location instantly\n2️⃣ Take bookings and appointments, with reminders\n3️⃣ Send order status updates automatically\n4️⃣ Send payment reminders with a UPI link\n5️⃣ Pass the chat to your team when a person is needed\n\nProQen builds AI and WhatsApp automation for restaurants, cafés, stores, clinics, schools and hotels across India, set up with your own menu, prices and rules, and connected to your billing or booking system.\n\nFixed quote before we start, and you own the source code.\n\n💬 Comment \"AUTO\" or WhatsApp +91 94531 26836\n🌐 proqen.com\n\n#whatsappautomation #aichatbot #whatsappbusiness #businessautomation #customerservice #restaurantindia #smallbusinessindia #digitalindia #noida #proqen"
   }
 ]

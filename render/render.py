@@ -250,7 +250,7 @@ def L_pos(s, i, n):
 <div><span class="kick">{e(s.get('kicker',''))}</span><h2>{rich(s['title'])}</h2><p class="sub" style="font-size:34px">{rich(s.get('sub',''))}</p>
 <div class="row" style="margin-top:36px">{''.join(f'<span class="pill" style="font-size:25px;padding:12px 22px">{e(t)}</span>' for t in s.get('tags',[]))}</div></div>
 <div class="mock rcpt" style="padding:40px 38px;transform:rotate(2deg)">
- <div style="font:800 34px D;text-align:center">TABLE 7</div><div style="text-align:center;font:500 22px I;color:var(--mut);margin:6px 0 18px">KOT #0482 · 8:42 PM</div>
+ <div style="font:800 34px D;text-align:center">{e(s.get('pos_head','TABLE 7'))}</div><div style="text-align:center;font:500 22px I;color:var(--mut);margin:6px 0 18px">{e(s.get('pos_meta','KOT #0482 · 8:42 PM'))}</div>
  {lines}<div class="l" style="border:none;font:800 40px D;padding-top:22px"><span>TOTAL</span><span>{e(s['total'])}</span></div>
  <div style="margin-top:18px;background:var(--ok);color:#fff;text-align:center;border-radius:16px;padding:16px;font:700 28px I">Paid via UPI ✓</div>
 </div></div>"""
